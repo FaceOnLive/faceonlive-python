@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faceonlive"
+version = "0.1.0"
+description = "Python client for the FaceOnLive Identity Hub REST API: face match, liveness, ID document reading and verification, face search"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["httpx>=0.24"]
+keywords = ["face-recognition", "liveness-detection", "id-verification", "ekyc", "kyc", "ocr", "mrz", "faceonlive"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,25 @@
+{
+  "description": "Python client for face recognition, liveness and ID verification APIs: face match, ID document OCR, document liveness, 1:N face search, eKYC in one call.",
+  "topics": [
+    "face-recognition",
+    "liveness-detection",
+    "id-verification",
+    "ekyc",
+    "kyc",
+    "python-client",
+    "api-client",
+    "face-verification",
+    "face-matching",
+    "ocr",
+    "mrz",
+    "document-liveness",
+    "anti-spoofing",
+    "identity-verification",
+    "faceonlive",
+    "python",
+    "sdk",
+    "httpx",
+    "face-search"
+  ],
+  "homepage": "https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=repo&utm_campaign=faceonlive-python#clients"
+}
